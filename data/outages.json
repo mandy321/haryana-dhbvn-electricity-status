@@ -1,43 +1,59 @@
 {
-  "last_updated": "2026-12-17T16:52:53.358Z",
+  "last_updated": "2026-12-17T21:06:07.055Z",
   "districts": {
     "Jind": [
       {
-        "feeder": "Khanda",
-        "area": "Khanda",
-        "start_time": "17-Dec-2026 15:59:11",
+        "feeder": "Dhankheri AP",
+        "area": "Dhankheri",
+        "start_time": "17-Dec-2026 16:01:25",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "Mohd. Khera AP",
-        "area": "Mohmmad Khera",
-        "start_time": "17-Dec-2026 16:20:42",
+        "feeder": "RODH-AP",
+        "area": "Rodh",
+        "start_time": "17-Dec-2026 16:01:18",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "Katwal",
-        "area": "Katwal",
-        "start_time": "17-Dec-2026 14:03:00",
-        "expected_restoration_time": "17-Dec-2026 18:20:00",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "DANDOLI AP",
-        "area": "Dhandoli",
-        "start_time": "17-Dec-2026 16:15:41",
+        "feeder": "BIDRANA RDS",
+        "area": "Bidrana",
+        "start_time": "17-Dec-2026 18:19:41",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "Khanda",
-        "area": "Khanada",
-        "start_time": "17-Dec-2026 15:59:11",
+        "feeder": "Mohal Khera DS",
+        "area": "Mohal khera",
+        "start_time": "17-Dec-2026 18:19:13",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "ALLAN AP",
+        "area": "Allan Jogi Khera",
+        "start_time": "18-Dec-2026 02:11:50",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MOHAN GARH AP",
+        "area": "Mohan Garh",
+        "start_time": "17-Dec-2026 16:00:03",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "Ghogrian  AP",
+        "area": "Ghoghrian",
+        "start_time": "17-Dec-2026 16:55:15",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -51,20 +67,12 @@
         "remarks": ""
       },
       {
-        "feeder": "Alipura AP",
-        "area": "Alipura",
-        "start_time": "17-Dec-2026 17:42:23",
+        "feeder": "Daroli Khera AP",
+        "area": "Daroli Khera",
+        "start_time": "17-Dec-2026 16:40:16",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
-      },
-      {
-        "feeder": "IGRAH AP",
-        "area": "Igrah AP",
-        "start_time": "17-Dec-2026 16:01:00",
-        "expected_restoration_time": "17-Dec-2026 20:30:00",
-        "dt": "",
-        "remarks": "UNPLANNED"
       },
       {
         "feeder": "Biroli",
@@ -91,17 +99,9 @@
         "remarks": ""
       },
       {
-        "feeder": "KHATLA AP",
-        "area": "Khatla",
-        "start_time": "17-Dec-2026 17:33:34",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SANGATPURA DS",
-        "area": "Jalpura Khurd",
-        "start_time": "17-Dec-2026 18:12:50",
+        "feeder": "Alipura AP",
+        "area": "Alipura",
+        "start_time": "17-Dec-2026 17:42:23",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -115,17 +115,17 @@
         "remarks": ""
       },
       {
-        "feeder": "Daroli Khera AP",
-        "area": "Daroli Khera",
-        "start_time": "17-Dec-2026 16:40:16",
+        "feeder": "SANGATPURA DS",
+        "area": "Jalpura Khurd",
+        "start_time": "17-Dec-2026 18:12:50",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "DANODA DS",
-        "area": "Sainthli",
-        "start_time": "17-Dec-2026 18:12:18",
+        "feeder": "KHATLA AP",
+        "area": "Khatla",
+        "start_time": "17-Dec-2026 17:33:34",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -163,6 +163,30 @@
         "remarks": ""
       },
       {
+        "feeder": "DANODA DS",
+        "area": "Sainthli",
+        "start_time": "17-Dec-2026 18:12:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "HANSDER ROAD AP",
+        "area": "Haripura",
+        "start_time": "17-Dec-2026 16:07:05",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KHARKARA AP",
+        "area": "Kharkara",
+        "start_time": "17-Dec-2026 16:01:04",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
         "feeder": "KAIR KHERI AP",
         "area": "Kairkheri",
         "start_time": "17-Dec-2026 15:59:59",
@@ -179,89 +203,33 @@
         "remarks": ""
       },
       {
-        "feeder": "ShamloKalan",
-        "area": "Shamlo Kalan",
-        "start_time": "17-Dec-2026 16:12:00",
-        "expected_restoration_time": "17-Dec-2026 20:00:00",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "ShamloKalan",
-        "area": "Samlo Khurd",
-        "start_time": "17-Dec-2026 16:12:00",
-        "expected_restoration_time": "17-Dec-2026 20:00:00",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "KHARKARA AP",
-        "area": "Kharkara",
-        "start_time": "17-Dec-2026 16:01:04",
+        "feeder": "DANDOLI AP",
+        "area": "Dhandoli",
+        "start_time": "17-Dec-2026 16:15:41",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "HANSDER ROAD AP",
-        "area": "Haripura",
-        "start_time": "17-Dec-2026 16:07:05",
+        "feeder": "Khanda",
+        "area": "Khanada",
+        "start_time": "17-Dec-2026 15:59:11",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "BIDRANA RDS",
-        "area": "Bidrana",
-        "start_time": "17-Dec-2026 18:19:41",
+        "feeder": "Khanda",
+        "area": "Khanda",
+        "start_time": "17-Dec-2026 15:59:11",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "Dhankheri AP",
-        "area": "Dhankheri",
-        "start_time": "17-Dec-2026 16:01:25",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "RODH-AP",
-        "area": "Rodh",
-        "start_time": "17-Dec-2026 16:01:18",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "MOHAN GARH AP",
-        "area": "Mohan Garh",
-        "start_time": "17-Dec-2026 16:00:03",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "Ghogrian  AP",
-        "area": "Ghoghrian",
-        "start_time": "17-Dec-2026 16:55:15",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "Kalta AP",
-        "area": "Kalta",
-        "start_time": "17-Dec-2026 16:54:00",
-        "expected_restoration_time": "17-Dec-2026 21:00:00",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "Mohal Khera DS",
-        "area": "Mohal khera",
-        "start_time": "17-Dec-2026 18:19:13",
+        "feeder": "Mohd. Khera AP",
+        "area": "Mohmmad Khera",
+        "start_time": "17-Dec-2026 16:20:42",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -269,208 +237,24 @@
     ],
     "Fatehabad": [
       {
-        "feeder": "DHABI KALAN DS",
-        "area": "Dhabi Kalan",
-        "start_time": "17-Dec-2026 16:25:56",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "GAGHAR AP",
-        "area": "Dhani Gobind Singh",
-        "start_time": "17-Dec-2026 16:07:29",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHABI KALAN DS",
-        "area": "Ramsara",
-        "start_time": "17-Dec-2026 16:25:56",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "GAGHAR AP",
-        "area": "Dhani Gopal Singh",
-        "start_time": "17-Dec-2026 16:07:29",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "GAGHAR AP",
-        "area": "Dhani Santokh Singh",
-        "start_time": "17-Dec-2026 16:07:29",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "GAGHAR AP",
-        "area": "Dhani Balkar Singh",
-        "start_time": "17-Dec-2026 16:07:29",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHABI KALAN DS",
-        "area": "Village Gadli",
-        "start_time": "17-Dec-2026 16:25:56",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHABI KALAN DS",
-        "area": "Daiyar",
-        "start_time": "17-Dec-2026 16:25:56",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHABI KALAN DS",
-        "area": "Dhabi Kaaln",
-        "start_time": "17-Dec-2026 16:25:56",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "GAGHAR AP",
-        "area": "Deshraj Sahib",
-        "start_time": "17-Dec-2026 16:07:29",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "NANHERI DS",
-        "area": "Nanheri",
-        "start_time": "17-Dec-2026 18:25:22",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHANI SHEKHANWALI DS",
-        "area": "Dhani Channanwali",
-        "start_time": "17-Dec-2026 18:15:52",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHANI SHEKHANWALI DS",
-        "area": "Village Dhani Sekhawali",
-        "start_time": "17-Dec-2026 18:15:52",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KUKRANWALI  DS",
-        "area": "Karnoli",
-        "start_time": "17-Dec-2026 18:15:47",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHANI SHEKHANWALI DS",
-        "area": "Dhani Sikha",
-        "start_time": "17-Dec-2026 18:15:52",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KUKRANWALI  DS",
-        "area": "Sahidawali",
-        "start_time": "17-Dec-2026 18:15:47",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "NANHERI DS",
-        "area": "Nanheri Khurad",
-        "start_time": "17-Dec-2026 18:25:22",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHANI SHEKHANWALI DS",
-        "area": "Dhani Sekha",
-        "start_time": "17-Dec-2026 18:15:52",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KUKRANWALI  DS",
-        "area": "Kukrawali",
-        "start_time": "17-Dec-2026 18:15:47",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHANI SHEKHANWALI DS",
-        "area": "Chanderawal",
-        "start_time": "17-Dec-2026 18:15:52",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KUKRANWALI  DS",
-        "area": "Kharati Khera",
-        "start_time": "17-Dec-2026 18:15:47",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "DHANI SHEKHANWALI DS",
-        "area": "Haripura",
-        "start_time": "17-Dec-2026 18:15:52",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KUKRANWALI  DS",
-        "area": "Kharti Khera",
-        "start_time": "17-Dec-2026 18:15:47",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "PALSAR AP",
-        "area": "Palsar Ap",
-        "start_time": "17-Dec-2026 15:59:04",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KUKRANWALI  DS",
-        "area": "Aakawali",
-        "start_time": "17-Dec-2026 18:15:47",
+        "feeder": "JHAR SAHIB DS",
+        "area": "Chugeali",
+        "start_time": "17-Dec-2026 18:15:12",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
         "feeder": "JHAR SAHIB DS",
-        "area": "Malhar",
+        "area": "Dhani Dharla",
+        "start_time": "17-Dec-2026 18:15:12",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHAR SAHIB DS",
+        "area": "Dhani Tobha",
         "start_time": "17-Dec-2026 18:15:12",
         "expected_restoration_time": "",
         "dt": "",
@@ -510,7 +294,7 @@
       },
       {
         "feeder": "JHAR SAHIB DS",
-        "area": "Dhani Tobha",
+        "area": "Malhar",
         "start_time": "17-Dec-2026 18:15:12",
         "expected_restoration_time": "",
         "dt": "",
@@ -518,7 +302,23 @@
       },
       {
         "feeder": "JHAR SAHIB DS",
-        "area": "Chugeali",
+        "area": "Dhani Chateria",
+        "start_time": "17-Dec-2026 18:15:12",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIBBI -II AP",
+        "area": "Old Tibbi Ap,Bhuna Ap",
+        "start_time": "17-Dec-2026 16:01:58",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHAR SAHIB DS",
+        "area": "Jhar Sahab",
         "start_time": "17-Dec-2026 18:15:12",
         "expected_restoration_time": "",
         "dt": "",
@@ -526,8 +326,16 @@
       },
       {
         "feeder": "JHAR SAHIB DS",
-        "area": "Dhani Dharla",
+        "area": "Tahani Thoba",
         "start_time": "17-Dec-2026 18:15:12",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDO KHURD AP",
+        "area": "Rangoi Ap",
+        "start_time": "17-Dec-2026 17:13:01",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -557,65 +365,81 @@
         "remarks": ""
       },
       {
-        "feeder": "JHAR SAHIB DS",
-        "area": "Jhar Sahab",
-        "start_time": "17-Dec-2026 18:15:12",
+        "feeder": "DHABI KALAN DS",
+        "area": "Ramsara",
+        "start_time": "17-Dec-2026 16:25:56",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "SIRSA ROAD (U)",
-        "area": "Geeta Colony Setaya Palace",
-        "start_time": "17-Dec-2026 20:31:44",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "JHAR SAHIB DS",
-        "area": "Tahani Thoba",
-        "start_time": "17-Dec-2026 18:15:12",
+        "feeder": "GAGHAR AP",
+        "area": "Dhani Gopal Singh",
+        "start_time": "17-Dec-2026 16:07:29",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "CHANDO KHURD AP",
-        "area": "Rangoi Ap",
-        "start_time": "17-Dec-2026 17:13:01",
+        "feeder": "GAGHAR AP",
+        "area": "Dhani Santokh Singh",
+        "start_time": "17-Dec-2026 16:07:29",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "TIBBI -II AP",
-        "area": "Old Tibbi Ap,Bhuna Ap",
-        "start_time": "17-Dec-2026 16:01:58",
+        "feeder": "DHABI KALAN DS",
+        "area": "Dhabi Kalan",
+        "start_time": "17-Dec-2026 16:25:56",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "SIRSA ROAD (U)",
-        "area": "Sirsa Road",
-        "start_time": "17-Dec-2026 20:31:44",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "JHAR SAHIB DS",
-        "area": "Dhani Chateria",
-        "start_time": "17-Dec-2026 18:15:12",
+        "feeder": "GAGHAR AP",
+        "area": "Dhani Gobind Singh",
+        "start_time": "17-Dec-2026 16:07:29",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "AJIT NAGAR DS",
-        "area": "Ajit Nagar",
-        "start_time": "17-Dec-2026 16:07:16",
+        "feeder": "DHABI KALAN DS",
+        "area": "Daiyar",
+        "start_time": "17-Dec-2026 16:25:56",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHABI KALAN DS",
+        "area": "Dhabi Kaaln",
+        "start_time": "17-Dec-2026 16:25:56",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHABI KALAN DS",
+        "area": "Village Gadli",
+        "start_time": "17-Dec-2026 16:25:56",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GAGHAR AP",
+        "area": "Deshraj Sahib",
+        "start_time": "17-Dec-2026 16:07:29",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GAGHAR AP",
+        "area": "Dhani Balkar Singh",
+        "start_time": "17-Dec-2026 16:07:29",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -638,19 +462,19 @@
       },
       {
         "feeder": "AJIT NAGAR DS",
-        "area": "Saharna",
+        "area": "Ajit Nagar",
         "start_time": "17-Dec-2026 16:07:16",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "AHARWAN AP",
-        "area": "Ahrwan Dhani Ap",
-        "start_time": "17-Dec-2026 20:58:02",
+        "feeder": "AJIT NAGAR DS",
+        "area": "Saharna",
+        "start_time": "17-Dec-2026 16:07:16",
         "expected_restoration_time": "",
         "dt": "",
-        "remarks": "PLANNED"
+        "remarks": ""
       },
       {
         "feeder": "AJIT NAGAR DS",
@@ -691,6 +515,38 @@
         "expected_restoration_time": "",
         "dt": "",
         "remarks": "PLANNED"
+      },
+      {
+        "feeder": "AHARWAN AP",
+        "area": "Ahrwan Dhani Ap",
+        "start_time": "17-Dec-2026 20:58:02",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": "PLANNED"
+      },
+      {
+        "feeder": "NANHERI DS",
+        "area": "Nanheri Khurad",
+        "start_time": "17-Dec-2026 18:25:22",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "NANHERI DS",
+        "area": "Nanheri",
+        "start_time": "17-Dec-2026 18:25:22",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "PALSAR AP",
+        "area": "Palsar Ap",
+        "start_time": "17-Dec-2026 15:59:04",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
       }
     ],
     "Sirsa": [
@@ -738,14 +594,6 @@
     "Hisar": [
       {
         "feeder": "PUTHI DS",
-        "area": "DHANI SHANKRI",
-        "start_time": "17-Dec-2026 18:24:55",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "PUTHI DS",
         "area": "PUTTHI",
         "start_time": "17-Dec-2026 18:24:55",
         "expected_restoration_time": "",
@@ -753,8 +601,56 @@
         "remarks": ""
       },
       {
+        "feeder": "PUTHI DS",
+        "area": "DHANI SHANKRI",
+        "start_time": "17-Dec-2026 18:24:55",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "PUTHI D.S",
+        "area": "Puthi",
+        "start_time": "18-Dec-2026 02:02:40",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BEER AP",
+        "area": "Ap Beer",
+        "start_time": "18-Dec-2026 02:01:02",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MADHA DS",
+        "area": "Madha",
+        "start_time": "17-Dec-2026 22:33:30",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MADHA DS",
+        "area": "Sotha Madha",
+        "start_time": "17-Dec-2026 22:33:30",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MADHA DS",
+        "area": "Madha",
+        "start_time": "17-Dec-2026 22:33:30",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
         "feeder": "KHARKARI DS",
-        "area": "GHIRAI",
+        "area": "Ghirai",
         "start_time": "17-Dec-2026 18:13:11",
         "expected_restoration_time": "",
         "dt": "",
@@ -762,7 +658,7 @@
       },
       {
         "feeder": "KHARKARI DS",
-        "area": "Ghirai",
+        "area": "GHIRAI",
         "start_time": "17-Dec-2026 18:13:11",
         "expected_restoration_time": "",
         "dt": "",
@@ -775,109 +671,45 @@
         "expected_restoration_time": "",
         "dt": "",
         "remarks": "PLANNED"
-      },
-      {
-        "feeder": "MUKLAN DS",
-        "area": "Kalwas",
-        "start_time": "17-Dec-2026 18:25:41",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "MUKLAN DS",
-        "area": "Bhariyan",
-        "start_time": "17-Dec-2026 18:25:41",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "MUKLAN DS",
-        "area": "BHERIA",
-        "start_time": "17-Dec-2026 18:25:41",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "MUKLAN DS",
-        "area": "Muklan",
-        "start_time": "17-Dec-2026 18:25:41",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "MUKLAN DS",
-        "area": "Devan",
-        "start_time": "17-Dec-2026 18:25:41",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "PALI  DS",
-        "area": "Raj Pura",
-        "start_time": "17-Dec-2026 18:15:54",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "PALI  DS",
-        "area": "Pali",
-        "start_time": "17-Dec-2026 18:15:54",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
       }
     ],
     "Bhiwani": [
       {
-        "feeder": "GHANGHALA AP",
-        "area": "Ghanghala",
-        "start_time": "17-Dec-2026 22:00:07",
+        "feeder": "SORDA ZADID AP",
+        "area": "Sorda kadim",
+        "start_time": "18-Dec-2026 02:00:53",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "MATANI DS",
-        "area": "Morka",
-        "start_time": "17-Dec-2026 18:11:47",
+        "feeder": "SORDA ZADID AP",
+        "area": "Sorda Jadid",
+        "start_time": "18-Dec-2026 02:00:53",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "MATANI DS",
-        "area": "Dhani Bhakra",
-        "start_time": "17-Dec-2026 18:11:47",
+        "feeder": "SORDA ZADID AP",
+        "area": "Dhani Sahajmanpur",
+        "start_time": "18-Dec-2026 02:00:53",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "MATANI DS",
-        "area": "Mithi",
-        "start_time": "17-Dec-2026 18:11:47",
+        "feeder": "GARWA AP",
+        "area": "Garwa Ap",
+        "start_time": "18-Dec-2026 01:58:46",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "MATANI DS",
-        "area": "Matani",
-        "start_time": "17-Dec-2026 18:11:47",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "TOSHAM (U)",
-        "area": "Whole Tosham Town",
-        "start_time": "17-Dec-2026 17:37:30",
+        "feeder": "DEVRALA AP",
+        "area": "Bijlanawas",
+        "start_time": "18-Dec-2026 02:14:13",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -913,21 +745,405 @@
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
-      }
-    ],
-    "Mahendrgarh": [
+      },
       {
-        "feeder": "TEHLA DS",
-        "area": "Tehla",
-        "start_time": "17-Dec-2026 16:58:40",
+        "feeder": "TOSHAM (U)",
+        "area": "Whole Tosham Town",
+        "start_time": "17-Dec-2026 17:37:30",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "TEHLA DS",
-        "area": "Mukundpura",
-        "start_time": "17-Dec-2026 16:58:40",
+        "feeder": "KHANAK DS",
+        "area": "Khanak",
+        "start_time": "18-Dec-2026 02:01:11",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHAIN PURA DS",
+        "area": "Asalwas Dubia",
+        "start_time": "18-Dec-2026 02:00:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHAIN PURA DS",
+        "area": "Legha Bhanan",
+        "start_time": "18-Dec-2026 02:00:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHAIN PURA DS",
+        "area": "Lehlana",
+        "start_time": "18-Dec-2026 02:00:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHAIN PURA DS",
+        "area": "Lalhani",
+        "start_time": "18-Dec-2026 02:00:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHAIN PURA DS",
+        "area": "Leghan (H)",
+        "start_time": "18-Dec-2026 02:00:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHAIN PURA DS",
+        "area": "Legha Hetwan",
+        "start_time": "18-Dec-2026 02:00:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MATANI DS",
+        "area": "Mithi",
+        "start_time": "17-Dec-2026 18:11:47",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MATANI DS",
+        "area": "Dhani Bhakra",
+        "start_time": "17-Dec-2026 18:11:47",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MATANI DS",
+        "area": "Morka",
+        "start_time": "17-Dec-2026 18:11:47",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MATANI DS",
+        "area": "Matani",
+        "start_time": "17-Dec-2026 18:11:47",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Bidola",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Chappar Rangan",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Kh. Makhwan",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Badalwala",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Jhanwari",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Saral",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Dhani Puniya",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Laxmanpura",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Chappar Bass",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JHANWARY AP",
+        "area": "Chappar Jogian",
+        "start_time": "18-Dec-2026 02:01:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "NALWA  DS",
+        "area": "Nalwa",
+        "start_time": "18-Dec-2026 02:22:56",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHANI MAHU AP",
+        "area": "Dhani Mahu Ap",
+        "start_time": "18-Dec-2026 02:00:13",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KARI ROOPA AP",
+        "area": "R/Roopa",
+        "start_time": "18-Dec-2026 02:01:04",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": "UNPLANNED"
+      },
+      {
+        "feeder": "GHANGHALA AP",
+        "area": "Ghanghala",
+        "start_time": "17-Dec-2026 22:00:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      }
+    ],
+    "Mahendrgarh": [
+      {
+        "feeder": "PATHERA AP",
+        "area": "Pathera",
+        "start_time": "18-Dec-2026 02:31:28",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TALWANA AP",
+        "area": "Talwana",
+        "start_time": "18-Dec-2026 02:30:30",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHANA AP",
+        "area": "Dhana",
+        "start_time": "18-Dec-2026 02:01:00",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BHARAF AP",
+        "area": "Unhani",
+        "start_time": "18-Dec-2026 02:30:48",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHANI AP",
+        "area": "Digrota AP",
+        "start_time": "17-Dec-2026 23:38:47",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "PILANIA AP",
+        "area": "Pilaniya",
+        "start_time": "18-Dec-2026 02:31:32",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BACHINI AP",
+        "area": "Bachini Ap",
+        "start_time": "17-Dec-2026 16:32:57",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GUJJARWAS AP",
+        "area": "Shakti Nagar Ki Dhani",
+        "start_time": "18-Dec-2026 02:31:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GUJJARWAS AP",
+        "area": "Gurjarwas",
+        "start_time": "18-Dec-2026 02:31:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GUJJARWAS AP",
+        "area": "Uninda Ki Dhani",
+        "start_time": "18-Dec-2026 02:31:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GUJJARWAS AP",
+        "area": "Gujjarwas Ki Dhani",
+        "start_time": "18-Dec-2026 02:31:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BHALKHI AP",
+        "area": "Bhalki",
+        "start_time": "17-Dec-2026 19:31:45",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MANDHIWALI AP",
+        "area": "Mandayali",
+        "start_time": "18-Dec-2026 02:30:54",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "SURETHI JAKHAL AP",
+        "area": "Surethi Jakhal AP",
+        "start_time": "17-Dec-2026 15:41:15",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "LAWN AP",
+        "area": "Lawan",
+        "start_time": "18-Dec-2026 02:32:14",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MOHANPUR AP (ATELI)",
+        "area": "Mohanpur",
+        "start_time": "18-Dec-2026 02:30:52",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "SHIMA-I AP",
+        "area": "Simha Village",
+        "start_time": "17-Dec-2026 16:26:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "SHIMA-I AP",
+        "area": "Test Simha By Ramagya",
+        "start_time": "17-Dec-2026 16:26:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "SHIMA-I AP",
+        "area": "Sihma",
+        "start_time": "17-Dec-2026 16:26:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "SHIMA-I AP",
+        "area": "Sihma Ap",
+        "start_time": "17-Dec-2026 16:26:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "NIZAMPUR (MU)",
+        "area": "Nizampur Mandi",
+        "start_time": "18-Dec-2026 01:53:13",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KOKA AP",
+        "area": "Koka",
+        "start_time": "18-Dec-2026 02:30:57",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "NANGAL AP",
+        "area": "Nangal",
+        "start_time": "18-Dec-2026 02:30:38",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "PALRI AP",
+        "area": "Palri Panihara",
+        "start_time": "18-Dec-2026 02:31:40",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -950,14 +1166,6 @@
       },
       {
         "feeder": "TEHLA DS",
-        "area": "Dhani Mukandpura",
-        "start_time": "17-Dec-2026 16:58:40",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "TEHLA DS",
         "area": "Maandi",
         "start_time": "17-Dec-2026 16:58:40",
         "expected_restoration_time": "",
@@ -965,81 +1173,33 @@
         "remarks": ""
       },
       {
-        "feeder": "SALIMPUR AP",
-        "area": "Salimpur",
-        "start_time": "17-Dec-2026 19:30:54",
+        "feeder": "TEHLA DS",
+        "area": "Tehla",
+        "start_time": "17-Dec-2026 16:58:40",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "BACHINI AP",
-        "area": "Bachini Ap",
-        "start_time": "17-Dec-2026 16:32:57",
+        "feeder": "TEHLA DS",
+        "area": "Mukundpura",
+        "start_time": "17-Dec-2026 16:58:40",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "GHISHA AP",
-        "area": "Horiculture",
-        "start_time": "17-Dec-2026 20:35:50",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "GHISHA AP",
-        "area": "Ghisha Ap",
-        "start_time": "17-Dec-2026 20:35:50",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "UNPLANNED"
-      },
-      {
-        "feeder": "BHALKHI AP",
-        "area": "Bhalki",
-        "start_time": "17-Dec-2026 19:31:45",
+        "feeder": "TEHLA DS",
+        "area": "Dhani Mukandpura",
+        "start_time": "17-Dec-2026 16:58:40",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "SURETHI JAKHAL AP",
-        "area": "Surethi Jakhal AP",
-        "start_time": "17-Dec-2026 15:41:15",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SHIMA-I AP",
-        "area": "Sihma",
-        "start_time": "17-Dec-2026 16:26:23",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SHIMA-I AP",
-        "area": "Sihma Ap",
-        "start_time": "17-Dec-2026 16:26:23",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SHIMA-I AP",
-        "area": "Simha Village",
-        "start_time": "17-Dec-2026 16:26:23",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SHIMA-I AP",
-        "area": "Test Simha By Ramagya",
-        "start_time": "17-Dec-2026 16:26:23",
+        "feeder": "KISHAN NAGAR AP",
+        "area": "Kishan Nagar",
+        "start_time": "18-Dec-2026 02:31:22",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1053,6 +1213,38 @@
         "remarks": ""
       },
       {
+        "feeder": "MANPURA AP",
+        "area": "Manpura",
+        "start_time": "18-Dec-2026 00:05:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BALANA AP 220 KV M/GARH",
+        "area": "Palh",
+        "start_time": "18-Dec-2026 02:31:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BALANA AP 220 KV M/GARH",
+        "area": "Balana",
+        "start_time": "18-Dec-2026 02:31:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BALANA AP 220 KV M/GARH",
+        "area": "Balana Ap",
+        "start_time": "18-Dec-2026 02:31:07",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
         "feeder": "DEWAS AP",
         "area": "Dewas",
         "start_time": "17-Dec-2026 19:31:14",
@@ -1061,9 +1253,9 @@
         "remarks": ""
       },
       {
-        "feeder": "BHUNGARKA DS",
-        "area": "Dhani Meena Wali",
-        "start_time": "17-Dec-2026 17:42:16",
+        "feeder": "JOHRI AP",
+        "area": "Johri Ap",
+        "start_time": "18-Dec-2026 02:30:58",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1078,7 +1270,39 @@
       },
       {
         "feeder": "BHUNGARKA DS",
+        "area": "Dhani Meena Wali",
+        "start_time": "17-Dec-2026 17:42:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BHUNGARKA DS",
         "area": "Dhani Swami",
+        "start_time": "17-Dec-2026 17:42:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BHUNGARKA DS",
+        "area": "Dhani Shyonathpura",
+        "start_time": "17-Dec-2026 17:42:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BHUNGARKA DS",
+        "area": "Dhani Bhagata",
+        "start_time": "17-Dec-2026 17:42:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BHUNGARKA DS",
+        "area": "Dhani Balaji",
         "start_time": "17-Dec-2026 17:42:16",
         "expected_restoration_time": "",
         "dt": "",
@@ -1101,25 +1325,17 @@
         "remarks": ""
       },
       {
-        "feeder": "BHUNGARKA DS",
-        "area": "Dhani Shyonathpura",
-        "start_time": "17-Dec-2026 17:42:16",
+        "feeder": "TAJPUR DS",
+        "area": "Nangal",
+        "start_time": "17-Dec-2026 21:28:59",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "BHUNGARKA DS",
-        "area": "Dhani Balaji",
-        "start_time": "17-Dec-2026 17:42:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "BHUNGARKA DS",
-        "area": "Dhani Bhagata",
-        "start_time": "17-Dec-2026 17:42:16",
+        "feeder": "TAJPUR DS",
+        "area": "Neerpur",
+        "start_time": "17-Dec-2026 21:28:59",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1151,22 +1367,6 @@
       {
         "feeder": "TAJPUR DS",
         "area": "Prithvipura",
-        "start_time": "17-Dec-2026 21:28:59",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "TAJPUR DS",
-        "area": "Nangal",
-        "start_time": "17-Dec-2026 21:28:59",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "TAJPUR DS",
-        "area": "Neerpur",
         "start_time": "17-Dec-2026 21:28:59",
         "expected_restoration_time": "",
         "dt": "",
@@ -1223,14 +1423,6 @@
     ],
     "Rewari": [
       {
-        "feeder": "KHATAWALI AP",
-        "area": "Khatawali",
-        "start_time": "17-Dec-2026 16:30:38",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
         "feeder": "KHIJURI AP",
         "area": "Khijuri",
         "start_time": "17-Dec-2026 16:32:06",
@@ -1255,54 +1447,6 @@
         "remarks": ""
       },
       {
-        "feeder": "NANGAL PATHANI DS",
-        "area": "Lula Ahir",
-        "start_time": "17-Dec-2026 13:15:35",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "NANGAL PATHANI DS",
-        "area": "Shyam Nagar",
-        "start_time": "17-Dec-2026 13:15:35",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "NANGAL PATHANI DS",
-        "area": "Bhurthala",
-        "start_time": "17-Dec-2026 13:15:35",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "NANGAL PATHANI DS",
-        "area": "Jahidpur",
-        "start_time": "17-Dec-2026 13:15:35",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "NANGAL PATHANI DS",
-        "area": "Bhurthla",
-        "start_time": "17-Dec-2026 13:15:35",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
-        "feeder": "NANGAL PATHANI DS",
-        "area": "Tumna",
-        "start_time": "17-Dec-2026 13:15:35",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": "PLANNED"
-      },
-      {
         "feeder": "ODHI AP",
         "area": "Nangliya",
         "start_time": "17-Dec-2026 22:01:24",
@@ -1319,31 +1463,167 @@
         "remarks": ""
       },
       {
-        "feeder": "MUSEPUR DS (1I)",
-        "area": "Musepur",
-        "start_time": "17-Dec-2026 16:12:30",
+        "feeder": "KHURAMPUR AP",
+        "area": "Khurampur",
+        "start_time": "17-Dec-2026 23:09:14",
         "expected_restoration_time": "",
         "dt": "",
-        "remarks": "UNPLANNED"
+        "remarks": ""
       },
       {
-        "feeder": "MUSEPUR DS (1I)",
-        "area": "Purkhotampur Dhani",
-        "start_time": "17-Dec-2026 16:12:30",
+        "feeder": "PIPAKI",
+        "area": "Pipaki",
+        "start_time": "18-Dec-2026 02:13:43",
         "expected_restoration_time": "",
         "dt": "",
-        "remarks": "UNPLANNED"
+        "remarks": ""
       },
       {
-        "feeder": "MUSEPUR DS (1I)",
-        "area": "Jatusana",
-        "start_time": "17-Dec-2026 16:12:30",
+        "feeder": "RANOLI AP",
+        "area": "Pranpura",
+        "start_time": "17-Dec-2026 23:09:17",
         "expected_restoration_time": "",
         "dt": "",
-        "remarks": "UNPLANNED"
+        "remarks": ""
+      },
+      {
+        "feeder": "KHATAWALI AP",
+        "area": "Khatawali",
+        "start_time": "17-Dec-2026 16:30:38",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KANWALI",
+        "area": "Kanwali",
+        "start_time": "18-Dec-2026 02:32:14",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "BAWWA AP",
+        "area": "Bawwa",
+        "start_time": "18-Dec-2026 02:31:50",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
       }
     ],
     "Gurugram": [
+      {
+        "feeder": "ROJKA MEO DS",
+        "area": "Rojka Meo",
+        "start_time": "17-Dec-2026 16:51:28",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "ROJKA MEO DS",
+        "area": "Bhiraoti",
+        "start_time": "17-Dec-2026 16:51:28",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KHORI AP",
+        "area": "Khori",
+        "start_time": "17-Dec-2026 15:50:18",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DABODA AP",
+        "area": "Daboda",
+        "start_time": "18-Dec-2026 02:00:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DABODA AP",
+        "area": "Joniyawas",
+        "start_time": "18-Dec-2026 02:00:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DABODA AP",
+        "area": "Jai Hind Ki Dhani",
+        "start_time": "18-Dec-2026 02:00:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DABODA AP",
+        "area": "Ramji Lal Ki Dhani",
+        "start_time": "18-Dec-2026 02:00:23",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHANAWAS AP",
+        "area": "Hamirpur",
+        "start_time": "18-Dec-2026 01:59:51",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MUSHED PUR AP",
+        "area": "Musedpur",
+        "start_time": "18-Dec-2026 02:00:21",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GOSHGARH-II AP",
+        "area": "Ghoshgarh",
+        "start_time": "18-Dec-2026 02:28:02",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "JUDOLA AP",
+        "area": "Khuram Pur",
+        "start_time": "18-Dec-2026 01:59:41",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "GARHI AP",
+        "area": "Subhe Ki Dhani",
+        "start_time": "18-Dec-2026 01:59:45",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KAROLA AP",
+        "area": "Garhi Nathe Khan",
+        "start_time": "18-Dec-2026 02:00:25",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KAROLA AP",
+        "area": "Khera Khurampur Road",
+        "start_time": "18-Dec-2026 02:00:25",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
       {
         "feeder": "SABRAS AP",
         "area": "Sutaka",
@@ -1353,48 +1633,24 @@
         "remarks": ""
       },
       {
-        "feeder": "SCP SECTOR-23 MARKET (U)",
-        "area": "Sector 23",
-        "start_time": "17-Dec-2026 21:33:00",
-        "expected_restoration_time": "17-Dec-2026 23:00:00",
+        "feeder": "KHANDEWALA DS",
+        "area": "Khandewla",
+        "start_time": "18-Dec-2026 02:16:37",
+        "expected_restoration_time": "",
         "dt": "",
-        "remarks": "HT JUMPER BROKEN"
+        "remarks": "UNPLANNED"
       },
       {
-        "feeder": "SCP SECTOR-23 MARKET (U)",
-        "area": "Chhipi Colony",
-        "start_time": "17-Dec-2026 21:33:00",
-        "expected_restoration_time": "17-Dec-2026 23:00:00",
+        "feeder": "MIRZAPUR DS",
+        "area": "Mirzapur",
+        "start_time": "17-Dec-2026 23:14:39",
+        "expected_restoration_time": "",
         "dt": "",
-        "remarks": "HT JUMPER BROKEN"
+        "remarks": ""
       },
       {
         "feeder": "SEWARI AP",
         "area": "Karola",
-        "start_time": "17-Dec-2026 16:08:15",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SEWARI AP",
-        "area": "Khera Khurampur Road",
-        "start_time": "17-Dec-2026 16:08:15",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SEWARI AP",
-        "area": "Sewari",
-        "start_time": "17-Dec-2026 16:08:15",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "SEWARI AP",
-        "area": "Siwari Dhani",
         "start_time": "17-Dec-2026 16:08:15",
         "expected_restoration_time": "",
         "dt": "",
@@ -1425,33 +1681,57 @@
         "remarks": ""
       },
       {
+        "feeder": "SEWARI AP",
+        "area": "Khera Khurampur Road",
+        "start_time": "17-Dec-2026 16:08:15",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "SEWARI AP",
+        "area": "Sewari",
+        "start_time": "17-Dec-2026 16:08:15",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "SEWARI AP",
+        "area": "Siwari Dhani",
+        "start_time": "17-Dec-2026 16:08:15",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TAJ NAGAR AP",
+        "area": "Taj Nagar",
+        "start_time": "18-Dec-2026 01:59:56",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TAJ NAGAR AP",
+        "area": "Fazilpur (Badli)",
+        "start_time": "18-Dec-2026 01:59:56",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "PATLI AP",
+        "area": "Patli",
+        "start_time": "18-Dec-2026 01:59:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
         "feeder": "SEWKA AP",
         "area": "Sewka",
         "start_time": "17-Dec-2026 16:32:50",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "ROJKA MEO DS",
-        "area": "Rojka Meo",
-        "start_time": "17-Dec-2026 16:51:28",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "ROJKA MEO DS",
-        "area": "Bhiraoti",
-        "start_time": "17-Dec-2026 16:51:28",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KHORI AP",
-        "area": "Khori",
-        "start_time": "17-Dec-2026 15:50:18",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1470,46 +1750,6 @@
         "feeder": "GHAGAS-I AP",
         "area": "Shahpur",
         "start_time": "17-Dec-2026 16:24:36",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "RANIYALA AP",
-        "area": "Rajpur Rangala",
-        "start_time": "17-Dec-2026 16:36:51",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "MAHU DS",
-        "area": "MAHU VILLAGE ROAD",
-        "start_time": "17-Dec-2026 16:33:02",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "PATHKHORI AP",
-        "area": "Nagal",
-        "start_time": "17-Dec-2026 16:37:02",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "PATHKHORI AP",
-        "area": "Pathkhori",
-        "start_time": "17-Dec-2026 16:37:02",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "PATHKHORI AP",
-        "area": "Chaipuri",
-        "start_time": "17-Dec-2026 16:37:02",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1539,6 +1779,54 @@
         "remarks": ""
       },
       {
+        "feeder": "PATHKHORI AP",
+        "area": "Nagal",
+        "start_time": "17-Dec-2026 16:37:02",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "PATHKHORI AP",
+        "area": "Pathkhori",
+        "start_time": "17-Dec-2026 16:37:02",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "PATHKHORI AP",
+        "area": "Chaipuri",
+        "start_time": "17-Dec-2026 16:37:02",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "RANIYALA AP",
+        "area": "Rajpur Rangala",
+        "start_time": "17-Dec-2026 16:36:51",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "MAHU DS",
+        "area": "MAHU VILLAGE ROAD",
+        "start_time": "17-Dec-2026 16:33:02",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "RITHATH DS",
+        "area": "RITATH VILLAGE",
+        "start_time": "18-Dec-2026 01:08:36",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
         "feeder": "CITY [F/ZHIRKA] (U)",
         "area": "City Area",
         "start_time": "17-Dec-2026 17:17:13",
@@ -1549,14 +1837,6 @@
       {
         "feeder": "MEOLI-I AP",
         "area": "Thekra",
-        "start_time": "17-Dec-2026 16:50:12",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "MEOLI-I AP",
-        "area": "Badoji",
         "start_time": "17-Dec-2026 16:50:12",
         "expected_restoration_time": "",
         "dt": "",
@@ -1579,9 +1859,89 @@
         "remarks": ""
       },
       {
-        "feeder": "KHAWJLIKA DS",
-        "area": "KHAWJLIKA",
-        "start_time": "17-Dec-2026 22:02:04",
+        "feeder": "MEOLI-I AP",
+        "area": "Badoji",
+        "start_time": "17-Dec-2026 16:50:12",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Ghatwasan",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Akhpur Pahari",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Buchaka",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Dungeja",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Dhana",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Bubalheri",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Tigawn",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Chandraka",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Luhingaka Khurd",
+        "start_time": "18-Dec-2026 02:29:46",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "TIGAON AP",
+        "area": "Sirasbass",
+        "start_time": "18-Dec-2026 02:29:46",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1589,24 +1949,8 @@
     ],
     "Faridabad": [
       {
-        "feeder": "FATEHPUR AP",
-        "area": "Fatehpur Billoch",
-        "start_time": "17-Dec-2026 16:35:19",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "FATEHPUR AP",
-        "area": "Panhera Kalan",
-        "start_time": "17-Dec-2026 16:35:19",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
         "feeder": "KC ROAD",
-        "area": "5E Bp Nit 5",
+        "area": "Nit 5 Block F",
         "start_time": "17-Dec-2026 19:00:24",
         "expected_restoration_time": "",
         "dt": "",
@@ -1614,7 +1958,15 @@
       },
       {
         "feeder": "KC ROAD",
-        "area": "Nit 5 Block E",
+        "area": "Nit 5 Block 5Cp",
+        "start_time": "17-Dec-2026 19:00:24",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KC ROAD",
+        "area": "5E Bp Nit 5",
         "start_time": "17-Dec-2026 19:00:24",
         "expected_restoration_time": "",
         "dt": "",
@@ -1638,15 +1990,7 @@
       },
       {
         "feeder": "KC ROAD",
-        "area": "Nit 5 Block F",
-        "start_time": "17-Dec-2026 19:00:24",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "KC ROAD",
-        "area": "Nit 5 Block 5Cp",
+        "area": "Nit 5 Block E",
         "start_time": "17-Dec-2026 19:00:24",
         "expected_restoration_time": "",
         "dt": "",
@@ -1656,6 +2000,22 @@
         "feeder": "KC ROAD",
         "area": "Nit 5 Block P",
         "start_time": "17-Dec-2026 19:00:24",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "FATEHPUR AP",
+        "area": "Fatehpur Billoch",
+        "start_time": "17-Dec-2026 16:35:19",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "FATEHPUR AP",
+        "area": "Panhera Kalan",
+        "start_time": "17-Dec-2026 16:35:19",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1690,6 +2050,22 @@
         "feeder": "KATESRA AP",
         "area": "Katesra",
         "start_time": "17-Dec-2026 16:33:11",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "HASSANPUR AP",
+        "area": "Takiya",
+        "start_time": "17-Dec-2026 16:36:04",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "HASSANPUR AP",
+        "area": "Satuagarhi",
+        "start_time": "17-Dec-2026 16:36:04",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1775,17 +2151,73 @@
         "remarks": ""
       },
       {
-        "feeder": "HASSANPUR AP",
-        "area": "Takiya",
-        "start_time": "17-Dec-2026 16:36:04",
+        "feeder": "CHANDHUT AP",
+        "area": "Mala Farm",
+        "start_time": "17-Dec-2026 16:27:16",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "HASSANPUR AP",
-        "area": "Satuagarhi",
-        "start_time": "17-Dec-2026 16:36:04",
+        "feeder": "CHANDHUT AP",
+        "area": "Sohan Singh Ka Dhani",
+        "start_time": "17-Dec-2026 16:27:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDHUT AP",
+        "area": "Village Broli",
+        "start_time": "17-Dec-2026 16:27:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDHUT AP",
+        "area": "Ghori Vill. Thantri",
+        "start_time": "17-Dec-2026 16:27:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDHUT AP",
+        "area": "Village Akbarpur Dakora",
+        "start_time": "17-Dec-2026 16:27:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDHUT AP",
+        "area": "Rasulpur",
+        "start_time": "17-Dec-2026 16:27:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDHUT AP",
+        "area": "Village Meesa",
+        "start_time": "17-Dec-2026 16:27:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDHUT AP",
+        "area": "Chandhut",
+        "start_time": "17-Dec-2026 16:27:16",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANDHUT AP",
+        "area": "Lalgarh",
+        "start_time": "17-Dec-2026 16:27:16",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -1957,81 +2389,41 @@
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Mala Farm",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Sohan Singh Ka Dhani",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Village Broli",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Ghori Vill. Thantri",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Village Akbarpur Dakora",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Rasulpur",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Village Meesa",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Chandhut",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
-      },
-      {
-        "feeder": "CHANDHUT AP",
-        "area": "Lalgarh",
-        "start_time": "17-Dec-2026 16:27:16",
-        "expected_restoration_time": "",
-        "dt": "",
-        "remarks": ""
       }
     ],
     "Charkhi Dadri": [
+      {
+        "feeder": "NORNGA BASS AP",
+        "area": "Norangabass Rudrol",
+        "start_time": "17-Dec-2026 19:05:53",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "CHANGROAD AP",
+        "area": "Chang Road",
+        "start_time": "18-Dec-2026 02:00:28",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHANI GANESHI AP",
+        "area": "Dhani khubi",
+        "start_time": "18-Dec-2026 02:01:54",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "DHANI GANESHI AP",
+        "area": "Dhani Ganeshi Ap",
+        "start_time": "18-Dec-2026 02:01:54",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
       {
         "feeder": "AJITPURA AP",
         "area": "Ajitpura",
@@ -2049,9 +2441,25 @@
         "remarks": ""
       },
       {
-        "feeder": "NORNGA BASS AP",
-        "area": "Norangabass Rudrol",
-        "start_time": "17-Dec-2026 19:05:53",
+        "feeder": "KADMA AP",
+        "area": "Kadma Ap",
+        "start_time": "18-Dec-2026 02:02:00",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KANHRA AP",
+        "area": "Kanhra Ap",
+        "start_time": "18-Dec-2026 02:01:49",
+        "expected_restoration_time": "",
+        "dt": "",
+        "remarks": ""
+      },
+      {
+        "feeder": "KADMA AP",
+        "area": "Kadma Ap",
+        "start_time": "18-Dec-2026 02:02:00",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
@@ -2073,17 +2481,17 @@
         "remarks": ""
       },
       {
-        "feeder": "DHANI THILODI AP",
-        "area": "Dhani Tilodi",
-        "start_time": "17-Dec-2026 20:41:42",
+        "feeder": "MANKAWAS AP",
+        "area": "Mankawas",
+        "start_time": "17-Dec-2026 16:00:15",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
       },
       {
-        "feeder": "MANKAWAS AP",
-        "area": "Mankawas",
-        "start_time": "17-Dec-2026 16:00:15",
+        "feeder": "DHANI THILODI AP",
+        "area": "Dhani Tilodi",
+        "start_time": "17-Dec-2026 20:41:42",
         "expected_restoration_time": "",
         "dt": "",
         "remarks": ""
